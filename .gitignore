@@ -1,0 +1,14 @@
+node_modules/
+.env*
+*.log
+*.local
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.pem
+*.key
+*.csv
+*.zip
+*.pdf

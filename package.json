@@ -1,0 +1,14 @@
+{
+  "name": "pimalab-printcost",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Local-first 3D printing cost and selling price calculator",
+  "exports": "./docs/engine.js",
+  "scripts": {
+    "test": "node --test && node --check docs/app.js",
+    "start": "node dev.js"
+  },
+  "engines": { "node": ">=22" }
+}
